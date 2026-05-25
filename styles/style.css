@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+    background-color: #1c2947;
+    color: #f1f5f9;
+}
+header {
+    background: linear-gradient(90deg, #5f43ff, #06d428);
+    text-align: center;
+    padding: 20px;
+}
+section {
+    margin-bottom: 30px;
+}
+div{
+    display: flex;
+    justify-content: center;
+}
+button{
+    padding: 10px;
+    background:#2563eb;
+    color:#fff;
+    border:none;
+    cursor:pointer
+}
+button:hover{
+    background: #0693d4;
+}
+p{
+    text-align: center;
+}
